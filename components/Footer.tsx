@@ -164,10 +164,7 @@ export default function Footer() {
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
           <div className="flex flex-col max-w-xs items-center space-x-2">
             <p className="text-xs text-white/50"> 
-              &copy; {new Date().getFullYear()} Galacti. Temporarily sponsored by {""}
-            </p>
-            <p className="text-xs text-white/50">
-              <Link href="https://www.soulex-consult.com" className="underline hover:text-white transition-colors">Soulex-Consult s.r.o.</Link>
+              &copy; {new Date().getFullYear()} Galacti.
             </p>
           </div>
           <div className="flex space-x-4">

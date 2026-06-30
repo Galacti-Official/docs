@@ -280,7 +280,7 @@ export default function ApiEndpoint({
   }
 
   return (
-    <div className="not-prose my-6 rounded-xl border border-white/10 bg-[#0d0f14] overflow-hidden font-mono text-sm">
+    <div className="not-prose my-6 rounded-xl border border-white/10 bg-black overflow-hidden font-mono text-sm">
 
       {/* ── header ── */}
       <div className="flex items-center gap-3 px-4 py-3 border-b border-white/8 bg-white/[0.02]">
@@ -308,13 +308,13 @@ export default function ApiEndpoint({
       </div>
 
       {/* ── request preview ── */}
-      <div className="relative group px-5 py-4 bg-[#0d0f14]">
+      <div className="relative group px-5 py-4 bg-black">
         <pre className="overflow-x-auto text-sm leading-relaxed">
           {requestHighlight[lang]}
         </pre>
         <button
           onClick={handleCopy}
-          className="absolute top-3 right-3 flex items-center gap-1.5 text-xs text-white/40 hover:text-white/70 transition px-2 py-1 rounded border border-white/8 hover:border-white/15 bg-[#0d0f14] opacity-0 group-hover:opacity-100 focus:opacity-100"
+          className="absolute top-3 right-3 flex items-center gap-1.5 text-xs text-white/40 hover:text-white/70 transition px-2 py-1 rounded border border-white/8 hover:border-white/15 bg-black opacity-0 group-hover:opacity-100 focus:opacity-100"
         >
           {copied ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
           {copied ? "Copied" : "Copy"}
@@ -339,7 +339,7 @@ export default function ApiEndpoint({
             </button>
 
             {dropdownOpen && (
-              <div className="absolute top-full left-0 mt-1 z-10 min-w-[180px] rounded-lg border border-white/10 bg-[#13151c] shadow-xl overflow-hidden">
+              <div className="absolute top-full left-0 mt-1 z-10 min-w-[180px] rounded-lg border border-white/10 bg-[#080808] shadow-xl overflow-hidden">
                 {responses.map((r, i) => (
                   <button
                     key={r.status}
@@ -364,7 +364,7 @@ export default function ApiEndpoint({
           </pre>
           <button
             onClick={handleCopyRes}
-            className="absolute top-3 right-3 flex items-center gap-1.5 text-xs text-white/40 hover:text-white/70 transition px-2 py-1 rounded border border-white/8 hover:border-white/15 bg-[#0d0f14] opacity-0 group-hover:opacity-100 focus:opacity-100"
+            className="absolute top-3 right-3 flex items-center gap-1.5 text-xs text-white/40 hover:text-white/70 transition px-2 py-1 rounded border border-white/8 hover:border-white/15 bg-black opacity-0 group-hover:opacity-100 focus:opacity-100"
           >
             {copiedRes ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
             {copiedRes ? "Copied" : "Copy"}

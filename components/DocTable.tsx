@@ -2,7 +2,7 @@ import React from "react";
 
 export function TableWrapper({ children }: { children: React.ReactNode }) {
   return (
-    <div className="not-prose my-6 w-full overflow-x-auto rounded-lg border border-white/10">
+    <div className="not-prose my-6 w-full overflow-x-auto rounded-lg border border-white/10 bg-black">
       <table className="w-full text-sm">{children}</table>
     </div>
   );
@@ -63,7 +63,7 @@ export function DataTable({ columns, rows }: DataTableProps) {
   );
 
   return (
-    <div className="not-prose my-6 w-full overflow-x-auto rounded-lg border border-white/10">
+    <div className="not-prose my-6 w-full overflow-x-auto rounded-lg border border-white/10 bg-black">
       <table className="w-full text-sm">
         <thead className="border-b border-white/10 bg-white/[0.03]">
           <tr>
